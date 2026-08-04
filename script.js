@@ -114,7 +114,7 @@ if (reelsComponent) {
         <div class="reel-shade"></div>
         <div class="reel-top"><span class="reel-label">Reels</span><span class="reel-number">${String(index + 1).padStart(2, '0')}</span></div>
         <span class="reel-play">${playIcon}</span>
-        <div class="reel-info"><h3>${reel.title}</h3><span class="reel-watch">Assistir no Instagram <span aria-hidden="true">↗</span></span></div>
+        <div class="reel-info"><h3>${reel.title}</h3><span class="reel-watch">Assistir no Instagram <i class="icon-arrow icon-arrow-ne" aria-hidden="true"></i></span></div>
       </a>`;
   }).join('');
 
