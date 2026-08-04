@@ -128,6 +128,7 @@ p{line-height:1.75}
   .instagram-button{width:min(100%,252px);justify-content:center}
 }
 .cta-inner{gap:clamp(36px,6vw,90px)}
+.content-link-disabled{cursor:default;opacity:.65}.articles .article-card{cursor:default}
 .specialty-strip{display:block;overflow:hidden;white-space:nowrap}.specialty-track{display:flex;align-items:center;width:max-content;height:100%;will-change:transform;animation:specialtyMarquee 22s linear infinite}.specialty-group{display:flex;align-items:center;gap:30px;height:100%;padding-right:30px}.specialty-strip:hover .specialty-track{animation-play-state:paused}@keyframes specialtyMarquee{to{transform:translateX(-50%)}}
 @media(max-width:600px){.specialty-track{animation-duration:17s}.specialty-group{gap:22px;padding-right:22px}}
 @media(prefers-reduced-motion:reduce){
