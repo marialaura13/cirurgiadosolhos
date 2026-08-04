@@ -1,5 +1,6 @@
 .doctor-page{background:#f6faf8}
 .doctor-page .site-header{background:rgba(246,250,248,.92)}
+.ui-arrow{display:block;flex:0 0 auto;width:16px;height:16px;overflow:visible}.button .ui-arrow{width:15px;height:15px}.play .ui-arrow{width:15px;height:15px}.inline-arrow-link{display:inline-flex;align-items:center;gap:7px}
 .profile-hero{position:relative;min-height:850px;padding:155px 0 85px;background:radial-gradient(circle at 78% 35%,#dff5ef 0,transparent 36%),linear-gradient(135deg,#f9fcfa,#edf7f4);overflow:hidden}
 .profile-hero-grid{display:grid;grid-template-columns:1.05fr .85fr;gap:80px;align-items:center}
 .back-link{display:inline-flex;align-items:center;gap:9px;margin-bottom:40px;color:#557078;font-size:14px;font-weight:700}
